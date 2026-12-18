@@ -20,7 +20,7 @@
 
 <main>
 <h1>Privacy policy</h1>
-<p class="muted">For the 3450 app on iPhone and Android. Last updated 16 December 2026. The app itself is in Danish; this is a translation of the <a href="privacy.html" lang="da" hreflang="da">Danish policy</a>, which decides if the two differ.</p>
+<p class="muted">For the 3450 app on iPhone and Android. Last updated 18 December 2026. The app itself is in Danish; this is a translation of the <a href="privacy.html" lang="da" hreflang="da">Danish policy</a>, which decides if the two differ.</p>
 
 <div class="card">
   <h2>In short</h2>
@@ -67,7 +67,9 @@
 <h3>Photos (Billeder)</h3>
 <ul>
   <li>The photos you share in the archive, with title, caption, the event they belong to, your name and the time.</li>
-  <li>Before a photo leaves your phone, the app removes its location and other metadata, such as the camera it was taken with. The photo is stored as a JPEG of at most 2,400 pixels on the long side, with a small version for lists.</li>
+  <li>Before a photo leaves your phone, the app removes its location and other metadata, such as the camera it was taken with. By default the photo is stored as a JPEG of at most 2,400 pixels on the long side, with a small version for lists.</li>
+  <li>If you turn on Fuld opløsning (full resolution) when you share, the server also stores a larger copy of the photo, up to 8,192 pixels on the long side. The app removes location and other metadata from it too. The group's members can view and save it.</li>
+  <li>Anyone in the group can add photos to an entry you shared. Each person deletes their own photos: if you delete yours, the others' stay in the entry.</li>
 </ul>
 
 <h3>Arkivfredag (the Friday photos)</h3>
@@ -81,6 +83,13 @@
 <ul>
   <li>Your messages and reactions.</li>
   <li>Photos, GIFs and files you send, and the files' names. The app removes location and other metadata from photos and GIFs. Files (PDF, DOCX and TXT) are sent as they are.</li>
+</ul>
+
+<h3>Bogklub (the book club)</h3>
+<ul>
+  <li>The books the group has read: title, author, a link to the book on Goodreads if the person who added the book wrote one, and who added it.</li>
+  <li>Your verdict on a book, Anbefaler (recommends) or Anbefaler ikke (doesn't), and when you gave it. Everyone in the group can see the books and who gave which verdict.</li>
+  <li>The link is only an address stored with us. The app fetches nothing from Goodreads and sends it nothing until you tap the link yourself. Goodreads' page then opens inside the app, and Goodreads' own rules apply.</li>
 </ul>
 
 <h3>Budget</h3>
@@ -129,7 +138,7 @@
 <table>
   <thead><tr><th>Who</th><th>Can see</th></tr></thead>
   <tbody>
-    <tr><td>Members of your group</td><td>Your name, your role and everything you share: trips, events, answers, photos in the archive, messages and the accounts. They can't see your email address.</td></tr>
+    <tr><td>Members of your group</td><td>Your name, your role and everything you share: trips, events, answers, photos in the archive, books and verdicts in Bogklub, messages and the accounts. They can't see your email address.</td></tr>
     <tr><td>Administrators of your group</td><td>Reports members have sent, and who sent them. Not reports about themselves or about what they shared themselves.</td></tr>
     <tr><td>Only you</td><td>The photos you have sent to Arkivfredag that are still waiting.</td></tr>
     <tr><td>Everyone else</td><td>Nothing. Without a code from the group there is nothing to see.</td></tr>
@@ -159,7 +168,7 @@
 <ul>
   <li>As long as you are in the group, or until you delete it yourself.</li>
   <li>When you delete a photo or a message, it disappears from the app at once and from the server within a few minutes.</li>
-  <li>Photos and files that reached the server without being shared are deleted automatically: after 6 hours in the chat and after a day elsewhere.</li>
+  <li>Photos and files that reached the server without being shared are deleted automatically: after 6 hours in the chat and after a day elsewhere. In Billeder, a share that wasn't finished can stay for up to five days, so you can continue it. That includes an interrupted upload of the larger copy.</li>
   <li>If you leave the group, what you shared stays with your name until you delete your account. The group decided that, so shared photos and conversations don't get holes.</li>
   <li>Something you have deleted can be in a backup for up to 30 days. Then it is gone from there too.</li>
 </ul>
@@ -170,6 +179,7 @@
   <li>Your photos in the archive: open the photo and choose Slet billede. You can also delete a whole upload at once.</li>
   <li>Your photos for Arkivfredag while they are waiting: withdraw them under Mine bidrag.</li>
   <li>Your chat messages: press and hold the message and choose Slet besked. Photos and files in the message are deleted with it.</li>
+  <li>Your verdict on a book: open the book and choose Fjern min vurdering. If you are the last who gave a verdict, the book is removed with it.</li>
   <li>Your name can be changed under Min profil.</li>
 </ul>
 <p>An event or a date poll can be cancelled. It then disappears from the lists but stays on the server. Only the treasurer can change the accounts, and an entry is cancelled rather than deleted, so the accounts still add up.</p>
@@ -186,8 +196,9 @@
   <li>your account, your name, your email address and your sign-in with Apple or Google</li>
   <li>your membership, your roles and your trips</li>
   <li>your chat messages with their photos, files and reactions</li>
-  <li>your photos in the archive and all your photos for Arkivfredag</li>
+  <li>your photos in the archive, including their larger copies, and all your photos for Arkivfredag</li>
   <li>your answers and votes</li>
+  <li>your verdicts in Bogklub, and the books nobody else has given a verdict on</li>
   <li>the invite codes you made that haven't been used</li>
   <li>the server's list of when you signed in and out</li>
 </ul>
@@ -195,6 +206,8 @@
 <ul>
   <li>Events and date polls you created. They stay without your name, because the others have answered them.</li>
   <li>Your purchases, payments and donations in the accounts. They stay with your name, so that the accounts still add up. The change log stays too. There you appear as "Tidligere medlem" (former member).</li>
+  <li>Books in Bogklub that you added and that others have given a verdict on. They stay without your name.</li>
+  <li>An entry with photos you shared, if others have added photos to it. Your photos are deleted, the others' stay.</li>
   <li>Copies that others saved on their own phones. We can't delete those.</li>
 </ul>
 <p>Backups are kept for 30 days, so after that what was deleted is gone from them too. If you are the group's only administrator, the member who has been in the group longest becomes administrator. All of it is under <a href="delete.html#english">Delete your account and data</a>.</p>

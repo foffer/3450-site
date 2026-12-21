@@ -20,7 +20,7 @@
 
 <main>
 <h1>Privacy policy</h1>
-<p class="muted">For the 3450 app on iPhone and Android. Last updated 18 December 2026. The app itself is in Danish; this is a translation of the <a href="privacy.html" lang="da" hreflang="da">Danish policy</a>, which decides if the two differ.</p>
+<p class="muted">For the 3450 app on iPhone and Android. Last updated 20 December 2026. The app itself is in Danish; this is a translation of the <a href="privacy.html" lang="da" hreflang="da">Danish policy</a>, which decides if the two differ.</p>
 
 <div class="card">
   <h2>In short</h2>
@@ -28,6 +28,7 @@
     <li>3450 is a private app for one group of friends. Only members of the group can see what is shared.</li>
     <li>There are no ads, no tracking and no analytics of how you use the app. We don't sell or share your information.</li>
     <li>What you share is kept on the group's own server, not with a company.</li>
+    <li>Notifications are optional and arrive only if you allow them. Apple and Google never receive names, titles or message text.</li>
     <li>You can delete your own photos, messages and trips in the app, and you can delete your whole account under Min profil.</li>
   </ul>
 </div>
@@ -106,12 +107,26 @@
 <h3>Reports</h3>
 <p>If you report a message, a picture, an Arkivfredag picture or a member, the server stores the report: what it is about (not a copy of the content), who shared it or which member it concerns, who reported it, when, and your note of up to 300 characters if you write one. A report about a member must have a note. The report can be seen by you and by the group's administrators, never by the person you report. An administrator doesn't see reports about themselves or about what they shared themselves. Whoever runs the server has technical access to them, as to everything else. When an administrator decides, the server also stores what happened and who did it. A report nobody has decided on stays until someone does, or until it closes by itself: when the message or picture is deleted, when the Arkivfredag ends, when the member is removed from the group, or when the account is deleted. Closed reports are deleted after 30 days. If you delete your account, the reports you sent are deleted at once. Reports about you are closed without your name on them and deleted after 30 days.</p>
 
+<h3>Notifications</h3>
+<p>Notifications are optional. Nothing is sent to your phone until you have said yes to them in the app and in the phone's settings. The server keeps this to be able to send them:</p>
+<ul>
+  <li><strong>Your phone's delivery address.</strong> We get it from Apple (iPhone) or Google (Android). We also store whether it is an iPhone or an Android, whether the app is a development build or a regular one, an installation ID, the app version, the time of the last registration and a hash of a read key. The key itself stays on your phone.</li>
+  <li><strong>Your choices.</strong> For each group, which kinds of notification you want, such as new plans, replies, chat, photos and budget. Everything is on by default, except All new photos. The server stores only the choices that differ from the default. Administrators and the treasurer have a few extra choices.</li>
+  <li><strong>Read marker in Chat.</strong> The newest message you have seen, and the time. It is used to count the messages you haven't read, and to not send a notification about a message you have already seen. It is stored even if you don't turn notifications on.</li>
+  <li><strong>Pending and sent notifications.</strong> Each notification is stored with the group, who it is for, what kind it is, what it is about (an internal ID), who triggered it, a count, times and whether it was sent. It holds no message text, caption, amount or payment details.</li>
+  <li><strong>Answer markers.</strong> To avoid telling you the same thing twice, we remember that you have answered a particular poll or event, even if you withdraw your answer. If you created a poll, we also remember that everyone else has answered it. We don't store the answer itself in a marker. In the same way we remember which two trips have already caused a notification that you are in the same place.</li>
+  <li><strong>Failures.</strong> If a notification goes wrong, the server writes only which part failed and an error code. There are no names or content.</li>
+</ul>
+<p>Apple on iPhone and Google on Android deliver the notification. Both receive your phone's delivery address and two technical IDs: the group's and the notification's. Apple also receives the title "3450" and a fixed text key. Google receives only the kind of notification. Neither receives names, titles or message text.</p>
+<p>The phone fetches first names and titles directly from 3450, using the installation ID and the read key. If it can't, it shows a fixed text. On the lock screen, both iPhone and Android are set to show the fixed text when your phone hides content. Otherwise names and titles can be seen, depending on your settings.</p>
+
 <h3>On your phone</h3>
 <ul>
   <li>Your sign-in, so you don't have to sign in every time. On iPhone it is in the keychain, on Android in an encrypted file.</li>
   <li>Copies of photos and files you have looked at, so they open quickly, and a few small settings.</li>
+  <li>If you have turned on notifications: the installation ID, the read key and a few routes, so that tapping a notification opens the right place. On iPhone they are in the keychain, on Android in an encrypted file. They contain no names, messages or titles.</li>
 </ul>
-<p>All of it is removed from the phone when you sign out or are removed from the group. Copies you saved yourself to Photos or to the phone are your own. The app doesn't touch them.</p>
+<p>All of it, notifications on the screen included, is removed from the phone when you sign out or are removed from the group. Copies you saved yourself to Photos or to the phone are your own. The app doesn't touch them.</p>
 
 <h3>Technical log</h3>
 <p>The server keeps a technical log, so that we can find faults and see if anyone tries to get in without permission.</p>
@@ -132,7 +147,6 @@
   <li>payment cards or access to your bank</li>
   <li>statistics on what you tap</li>
 </ul>
-<p>The app doesn't send notifications yet. When it does, the server will need an address for your phone to send them to. We will update this page first.</p>
 
 <h2 id="who-sees">Who can see what?</h2>
 <table>
@@ -140,7 +154,7 @@
   <tbody>
     <tr><td>Members of your group</td><td>Your name, your role and everything you share: trips, events, answers, photos in the archive, books and verdicts in Bogklub, messages and the accounts. They can't see your email address.</td></tr>
     <tr><td>Administrators of your group</td><td>Reports members have sent, and who sent them. Not reports about themselves or about what they shared themselves.</td></tr>
-    <tr><td>Only you</td><td>The photos you have sent to Arkivfredag that are still waiting.</td></tr>
+    <tr><td>Only you</td><td>The photos you have sent to Arkivfredag that are still waiting. Your notification choices and your read marker in Chat.</td></tr>
     <tr><td>Everyone else</td><td>Nothing. Without a code from the group there is nothing to see.</td></tr>
     <tr><td>The person who runs the server</td><td>Has technical access to everything on the server, your email address included. It is used only to keep the app running, fix faults and delete what you ask for.</td></tr>
   </tbody>
@@ -160,6 +174,7 @@
 <ul>
   <li><strong>Apple</strong>, when you sign in with Apple. On iPhone the app also uses Apple Maps to find cities: what you type in the search field of a trip is sent to Apple.</li>
   <li><strong>Google</strong>, when you sign in with Google.</li>
+  <li><strong>Apple and Google</strong> again, if you turn on notifications: they carry them on to your phone. See Notifications above for what they receive.</li>
   <li><strong>TestFlight, the App Store and Google Play</strong>, where you get the app. Apple and Google may send us crash reports and the feedback you choose to share. That follows their own rules.</li>
 </ul>
 <p>The app has no ads, no tracking and no tools from other companies that measure your use.</p>
@@ -171,6 +186,11 @@
   <li>Photos and files that reached the server without being shared are deleted automatically: after 6 hours in the chat and after a day elsewhere. In Billeder, a share that wasn't finished can stay for up to five days, so you can continue it. That includes an interrupted upload of the larger copy.</li>
   <li>If you leave the group, what you shared stays with your name until you delete your account. The group decided that, so shared photos and conversations don't get holes.</li>
   <li>Something you have deleted can be in a backup for up to 30 days. Then it is gone from there too.</li>
+  <li>Your phone's delivery address and installation ID: until you turn notifications off, sign out or delete your account. If the phone hasn't registered for 30 days, or you are no longer in any group, the daily cleanup deletes them. You can have up to ten phones. If you register an eleventh, the one used longest ago is deleted.</li>
+  <li>Notifications, pending or sent: the daily cleanup deletes them after seven days. If you turn a kind of notification off, the pending ones of that kind are deleted at once.</li>
+  <li>Your choices and your read marker: as long as you are in the group. If you are removed or delete your account, they are deleted.</li>
+  <li>Answer markers: until the poll or event is deleted, or until you leave the group or delete your account. The marker about two trips in the same place: until one of the trips is deleted; that also happens when you delete your account, but not when you only leave the group.</li>
+  <li>Failure notes about notifications: 7 days.</li>
 </ul>
 
 <h2 id="delete-yourself">What you can delete yourself in the app</h2>
@@ -187,6 +207,7 @@
 <h2 id="leave">How to leave the group</h2>
 <p>There is no button for it in the app yet. Write to an administrator of the group or to <a href="mailto:christoffer@buusmann.com">christoffer@buusmann.com</a>. The administrator removes you under Min profil → Medlemmer. You lose access at once, and you need a new code to join again.</p>
 <p>Your account still exists, and what you shared stays with your name. If you want that deleted too, read on.</p>
+<p>Your notification choices, read marker, answer markers and the pending notifications for you are deleted at once. If it is your last group, your phone's delivery address is deleted too.</p>
 
 <h2 id="delete">How to delete your account and data</h2>
 <p>Open Min profil in the app, tap Slet konto (Delete account) and then Slet min konto. The account is deleted at once, and this can't be undone.</p>
@@ -198,6 +219,7 @@
   <li>your chat messages with their photos, files and reactions</li>
   <li>your photos in the archive, including their larger copies, and all your photos for Arkivfredag</li>
   <li>your answers and votes</li>
+  <li>your notification choices, your read marker in Chat, your phones' delivery addresses and the notifications waiting for you</li>
   <li>your verdicts in Bogklub, and the books nobody else has given a verdict on</li>
   <li>the invite codes you made that haven't been used</li>
   <li>the server's list of when you signed in and out</li>
@@ -216,7 +238,7 @@
 
 <h2 id="rights">Your rights</h2>
 <p>You can always ask what we have stored about you, have it corrected and have it deleted. Write to <a href="mailto:christoffer@buusmann.com">christoffer@buusmann.com</a>.</p>
-<p>We store your information because you chose to join the group and share it. If you are unhappy with how we handle it, you can complain to the Danish Data Protection Agency at <a href="https://www.datatilsynet.dk">datatilsynet.dk</a>.</p>
+<p>We store your information because you chose to join the group and share it. The same goes for notifications: we store your phone's delivery address and your choices because you turned them on yourself. The read marker in Chat is part of Chat and is stored because you are in the group and use Chat, also when notifications are off. If you are unhappy with how we handle it, you can complain to the Danish Data Protection Agency at <a href="https://www.datatilsynet.dk">datatilsynet.dk</a>.</p>
 
 <h2 id="children">Children</h2>
 <p>3450 is made for a group of adult friends and is not for children. Everyone in the group is 18 or older. See also the <a href="child-safety-en.html">child safety standards</a>.</p>

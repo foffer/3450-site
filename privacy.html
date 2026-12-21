@@ -20,7 +20,7 @@
 
 <main>
 <h1>Privatlivspolitik</h1>
-<p class="muted">Gælder for appen 3450 til iPhone og Android. Senest opdateret 18. december 2026.</p>
+<p class="muted">Gælder for appen 3450 til iPhone og Android. Senest opdateret 20. december 2026.</p>
 
 <div class="card">
   <h2>Kort fortalt</h2>
@@ -28,6 +28,7 @@
     <li>3450 er en privat app for én vennegruppe. Kun medlemmer af gruppen kan se det, I deler.</li>
     <li>Der er ingen reklamer, ingen sporing og ingen statistik over, hvordan du bruger appen. Vi sælger og deler ikke dine oplysninger.</li>
     <li>Det, du deler, ligger på gruppens egen server og ikke hos et firma.</li>
+    <li>Notifikationer er valgfrie og kommer kun, hvis du tillader dem. Apple og Google får aldrig navne, titler eller beskedtekst.</li>
     <li>Du kan selv slette dine billeder, beskeder og ture i appen, og du kan slette hele din konto under Min profil.</li>
   </ul>
 </div>
@@ -106,12 +107,26 @@
 <h3>Rapporter</h3>
 <p>Rapporterer du en besked, et billede, et Arkivfredag-billede eller et medlem, gemmer serveren rapporten: hvad den handler om (ikke en kopi af indholdet), hvem der har delt det, eller hvilket medlem det gælder, hvem der rapporterede, hvornår, og din note på op til 300 tegn, hvis du skriver en. Rapporterer du et medlem, skal der stå en note. Rapporten kan ses af dig og af gruppens administratorer, aldrig af den, du rapporterer. En administrator ser ikke rapporter om sig selv eller om det, vedkommende selv har delt. Den, der driver serveren, har teknisk adgang til dem som til alt andet. Når en administrator tager stilling, gemmer serveren også, hvad der skete, og hvem der gjorde det. En rapport, ingen har taget stilling til, bliver liggende, indtil nogen gør det, eller indtil den lukker af sig selv: når beskeden eller billedet er slettet, når Arkivfredagen er slut, når medlemmet er fjernet fra gruppen, eller når kontoen er slettet. Lukkede rapporter bliver slettet efter 30 dage. Sletter du din konto, bliver de rapporter, du har sendt, slettet med det samme. Rapporter om dig bliver lukket uden dit navn på og slettet efter 30 dage.</p>
 
+<h3>Notifikationer</h3>
+<p>Notifikationer er valgfrie. Der sendes intet til din telefon, før du har sagt ja til dem i appen og i telefonens indstillinger. Det gemmer serveren for at kunne sende dem:</p>
+<ul>
+  <li><strong>Telefonens adresse til notifikationer.</strong> Den får vi fra Apple (iPhone) eller Google (Android). Vi gemmer også, om det er en iPhone eller en Android, om appen er en udviklerversion eller en almindelig version, et installations-id, appversionen, tidspunktet for seneste registrering og et kontroltal for en læsenøgle. Selve nøglen ligger kun på din telefon.</li>
+  <li><strong>Dine valg.</strong> For hver gruppe, hvilke slags notifikationer du vil have, fx nye planer, svar, chat, billeder og budget. Alt er slået til som standard, undtagen Alle nye billeder. Serveren gemmer kun de valg, der afviger fra standarden. Administratorer og kassereren har et par ekstra valg.</li>
+  <li><strong>Læsemarkering i Chat.</strong> Den nyeste besked, du har set, og tidspunktet. Den bruges til at tælle de beskeder, du ikke har læst, og til ikke at sende en notifikation om en besked, du allerede har set. Den bliver gemt, også hvis du ikke slår notifikationer til.</li>
+  <li><strong>De ventende og sendte notifikationer.</strong> Hver notifikation står hos os med gruppen, hvem den er til, hvilken slags den er, hvad den handler om (et internt id), hvem der udløste den, antal, tidspunkter og om den er sendt. Der står ingen beskedtekst, billedtekst, beløb eller betalingsoplysninger i den.</li>
+  <li><strong>Svarmarkeringer.</strong> For ikke at give besked om det samme to gange husker vi, at du har svaret på en bestemt afstemning eller begivenhed, også hvis du trækker dit svar tilbage. Er du den, der har lavet en afstemning, husker vi også, at alle de andre har svaret. Vi gemmer ikke selve svaret i en markering. På samme måde husker vi, hvilke to ture der allerede har givet en notifikation om, at I er samme sted.</li>
+  <li><strong>Fejl.</strong> Går en notifikation galt, skriver serveren kun, hvilken del der fejlede, og en fejlkode. Der står ingen navne eller indhold.</li>
+</ul>
+<p>Apple på iPhone og Google på Android leverer notifikationen. Begge får telefonens adresse og to tekniske id’er: gruppens og notifikationens. Apple får desuden titlen »3450« og en fast tekstnøgle. Google får kun typen af notifikation. Ingen af dem får navne, titler eller beskedtekst.</p>
+<p>Telefonen henter selv fornavne og titler direkte hos 3450 med installations-id’et og læsenøglen. Kan den ikke det, viser den en fast tekst. På låseskærmen er både iPhone og Android sat til at vise den faste tekst, når din telefon skjuler indhold. Ellers kan navne og titler ses efter dine indstillinger.</p>
+
 <h3>På din telefon</h3>
 <ul>
   <li>Dit login, så du ikke skal logge ind hver gang. På iPhone ligger det i nøgleringen, på Android i en krypteret fil.</li>
   <li>Kopier af billeder og filer, du har set, så de åbner hurtigt, og et par små indstillinger.</li>
+  <li>Hvis du har slået notifikationer til: installations-id’et, læsenøglen og et par ruter, så et tryk på en notifikation åbner det rigtige sted. På iPhone ligger de i nøgleringen, på Android i en krypteret fil. De indeholder ingen navne, beskeder eller titler.</li>
 </ul>
-<p>Det hele bliver slettet fra telefonen, når du logger ud, eller hvis du bliver fjernet fra gruppen. Kopier, du selv har gemt i Fotos eller på telefonen, er dine egne. Dem rører appen ikke.</p>
+<p>Det hele, notifikationer på skærmen med, bliver slettet fra telefonen, når du logger ud, eller hvis du bliver fjernet fra gruppen. Kopier, du selv har gemt i Fotos eller på telefonen, er dine egne. Dem rører appen ikke.</p>
 
 <h3>Teknisk log</h3>
 <p>Serveren fører en teknisk log, så vi kan finde fejl og se, om nogen prøver at komme ind uden lov.</p>
@@ -132,7 +147,6 @@
   <li>betalingskort eller adgang til din bank</li>
   <li>statistik over, hvad du trykker på</li>
 </ul>
-<p>Appen sender ikke notifikationer endnu. Når den gør, skal serveren kende en adresse på din telefon for at kunne sende dem. Så opdaterer vi denne side først.</p>
 
 <h2 id="hvem-ser">Hvem kan se hvad?</h2>
 <table>
@@ -140,7 +154,7 @@
   <tbody>
     <tr><td>Medlemmer af din gruppe</td><td>Dit navn, din rolle og alt det, du deler: ture, begivenheder, svar, billeder i arkivet, bøger og vurderinger i Bogklub, beskeder og regnskabet. De kan ikke se din mailadresse.</td></tr>
     <tr><td>Administratorer i din gruppe</td><td>Rapporter, medlemmer har sendt, og hvem der har sendt dem. Ikke rapporter om dem selv eller om det, de selv har delt.</td></tr>
-    <tr><td>Kun dig</td><td>De billeder, du har sendt til Arkivfredag, og som stadig venter.</td></tr>
+    <tr><td>Kun dig</td><td>De billeder, du har sendt til Arkivfredag, og som stadig venter. Dine valg af notifikationer og din læsemarkering i Chat.</td></tr>
     <tr><td>Alle andre</td><td>Ingenting. Uden en kode fra gruppen kan man ikke se noget.</td></tr>
     <tr><td>Den, der driver serveren</td><td>Har teknisk adgang til alt, der ligger på serveren, også din mailadresse. Adgangen bliver kun brugt til at holde appen i gang, rette fejl og slette det, du beder om.</td></tr>
   </tbody>
@@ -160,6 +174,7 @@
 <ul>
   <li><strong>Apple</strong>, når du logger ind med Apple. På iPhone bruger appen også Apple Kort til at finde byer: det, du skriver i søgefeltet under en tur, bliver sendt til Apple.</li>
   <li><strong>Google</strong>, når du logger ind med Google.</li>
+  <li><strong>Apple og Google</strong> igen, hvis du slår notifikationer til: de sender dem frem til din telefon. Se Notifikationer ovenfor for, hvad de får.</li>
   <li><strong>TestFlight, App Store og Google Play</strong>, som du henter appen fra. Apple og Google kan sende os nedbrudsrapporter og den feedback, du selv vælger at dele. Det sker efter deres egne regler.</li>
 </ul>
 <p>Appen har ingen reklamer, ingen sporing og ingen værktøjer fra andre firmaer, der måler din brug.</p>
@@ -171,6 +186,11 @@
   <li>Billeder og filer, der er blevet sendt til serveren uden at blive delt, bliver slettet af sig selv: efter 6 timer i chatten og efter et døgn de andre steder. I Billeder kan en deling, der ikke blev færdig, ligge i op til fem dage, så du kan fortsætte den. Det gælder også en afbrudt upload af den større udgave.</li>
   <li>Forlader du gruppen, bliver det, du har delt, stående med dit navn, indtil du sletter din konto. Det har gruppen besluttet, så fælles billeder og samtaler ikke får huller.</li>
   <li>Noget, du har slettet, kan ligge i en sikkerhedskopi i op til 30 dage. Så er det også væk derfra.</li>
+  <li>Telefonens adresse og installations-id: til du slår notifikationer fra, logger ud eller sletter din konto. Er telefonen ikke meldt til i 30 dage, eller er du ikke længere med i nogen gruppe, sletter den daglige oprydning dem. Du kan have op til ti telefoner. Melder du en ellevte til, bliver den, der er brugt for længst siden, slettet.</li>
+  <li>Notifikationer, ventende eller sendte: den daglige oprydning sletter dem efter syv dage. Slår du en slags notifikation fra, slettes de ventende af den slags med det samme.</li>
+  <li>Dine valg og din læsemarkering: så længe du er med i gruppen. Bliver du fjernet, eller sletter du din konto, slettes de.</li>
+  <li>Svarmarkeringer: til afstemningen eller begivenheden bliver slettet, eller til du forlader gruppen eller sletter din konto. Markeringen om to ture i samme sted: til en af turene bliver slettet; det sker også, når du sletter din konto, men ikke, når du kun forlader gruppen.</li>
+  <li>Fejlnoter om notifikationer: 7 dage.</li>
 </ul>
 
 <h2 id="slet-selv">Det kan du selv slette i appen</h2>
@@ -187,6 +207,7 @@
 <h2 id="forlad">Sådan forlader du gruppen</h2>
 <p>Der er ikke en knap til det i appen endnu. Skriv til en administrator i gruppen eller til <a href="mailto:christoffer@buusmann.com">christoffer@buusmann.com</a>. Administratoren fjerner dig under Min profil → Medlemmer. Du mister adgangen med det samme, og det kræver en ny kode at komme med igen.</p>
 <p>Din konto findes stadig, og det, du har delt, bliver stående med dit navn. Vil du også have det slettet, så læs videre.</p>
+<p>Dine notifikationsvalg, din læsemarkering, svarmarkeringer og de ventende notifikationer til dig bliver slettet med det samme. Er det din sidste gruppe, bliver telefonens adresse til notifikationer det også.</p>
 
 <h2 id="slet">Sådan sletter du din konto og dine data</h2>
 <p>Åbn Min profil i appen, tryk på Slet konto og så på Slet min konto. Kontoen bliver slettet med det samme, og det kan ikke fortrydes.</p>
@@ -198,6 +219,7 @@
   <li>dine beskeder i chatten med billeder, filer og reaktioner</li>
   <li>dine billeder i arkivet, også de større udgaver, og alle dine billeder til Arkivfredag</li>
   <li>dine svar og stemmer</li>
+  <li>dine notifikationsvalg, din læsemarkering i Chat, dine telefoners adresser til notifikationer og de notifikationer, der venter på dig</li>
   <li>dine vurderinger i Bogklub og de bøger, ingen andre har vurderet</li>
   <li>de koder, du har lavet, og som ikke er brugt</li>
   <li>serverens liste over, hvornår du har logget ind og ud</li>
@@ -216,7 +238,7 @@
 
 <h2 id="rettigheder">Dine rettigheder</h2>
 <p>Du kan altid spørge, hvad vi har gemt om dig, få det rettet og få det slettet. Skriv til <a href="mailto:christoffer@buusmann.com">christoffer@buusmann.com</a>.</p>
-<p>Vi gemmer dine oplysninger, fordi du selv har valgt at være med i gruppen og dele dem. Er du utilfreds med, hvordan vi behandler dem, kan du klage til Datatilsynet på <a href="https://www.datatilsynet.dk">datatilsynet.dk</a>.</p>
+<p>Vi gemmer dine oplysninger, fordi du selv har valgt at være med i gruppen og dele dem. Det gælder også notifikationer: vi gemmer telefonens adresse og dine valg, fordi du selv har slået dem til. Læsemarkeringen i Chat er en del af Chat og bliver gemt, fordi du er med i gruppen og bruger Chat, også hvis notifikationer er slået fra. Er du utilfreds med, hvordan vi behandler dem, kan du klage til Datatilsynet på <a href="https://www.datatilsynet.dk">datatilsynet.dk</a>.</p>
 
 <h2 id="boern">Børn</h2>
 <p>3450 er lavet til en gruppe voksne venner og er ikke for børn. Alle i gruppen er fyldt 18 år. Se også <a href="child-safety.html">Børns sikkerhed</a>.</p>
